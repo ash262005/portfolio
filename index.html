@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ocean Gradient — A stunning portfolio for UI/UX Designers and Creative Developers. Deep navy to teal aesthetics, glassmorphism, and fluid wave animations." />
+  <meta name="theme-color" content="#020c1b" />
+  <title>Ocean Gradient — UI/UX Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#">
+        <span class="logo-icon">◈</span>
+        <span>OceanUI</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#services" id="nav-services">Services</a></li>
+        <li><a href="#work" id="nav-work">Work</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#contact" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-ghost" id="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <!-- Animated orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="badge-pill" id="hero-badge">
+        <span class="badge-dot"></span>
+        Available for freelance
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Crafting Digital<br />
+        <span class="gradient-text">Ocean Experiences</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        UI/UX Designer & Creative Developer blending deep aesthetics with fluid interactions — turning visions into breathtaking digital realities.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#work" class="btn btn-primary" id="btn-work">View My Work</a>
+        <a href="#contact" class="btn btn-outline" id="btn-contact">Let's Talk</a>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat">
+          <span class="stat-num">48+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5 yrs</span>
+          <span class="stat-label">Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">32+</span>
+          <span class="stat-label">Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="hero-visual">
+      <div class="hero-card-stack">
+        <div class="visual-card card-back"></div>
+        <div class="visual-card card-mid"></div>
+        <div class="visual-card card-front">
+          <div class="vc-header">
+            <div class="vc-dots">
+              <span class="dot dot-r"></span>
+              <span class="dot dot-y"></span>
+              <span class="dot dot-g"></span>
+            </div>
+            <span class="vc-tag">design_system.fig</span>
+          </div>
+          <div class="vc-body">
+            <div class="vc-color-row">
+              <div class="vc-swatch" style="background:#020c1b"></div>
+              <div class="vc-swatch" style="background:#0a2a4a"></div>
+              <div class="vc-swatch" style="background:#4facfe"></div>
+              <div class="vc-swatch" style="background:#00f2fe"></div>
+              <div class="vc-swatch" style="background:#e0f7fa"></div>
+            </div>
+            <div class="vc-bars">
+              <div class="vc-bar" style="width:90%"><span>Typography</span><span>90%</span></div>
+              <div class="vc-bar-fill" style="--w:90%"></div>
+              <div class="vc-bar" style="width:80%"><span>Components</span><span>80%</span></div>
+              <div class="vc-bar-fill" style="--w:80%"></div>
+              <div class="vc-bar" style="width:95%"><span>Tokens</span><span>95%</span></div>
+              <div class="vc-bar-fill" style="--w:95%"></div>
+            </div>
+            <div class="vc-preview">
+              <div class="vc-btn-preview">Button</div>
+              <div class="vc-pill-preview">Label</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Floating badges -->
+      <div class="float-badge fb-1">
+        <span class="fb-icon">✦</span> Figma Expert
+      </div>
+      <div class="float-badge fb-2">
+        <span class="fb-icon">⚡</span> React Dev
+      </div>
+      <div class="float-badge fb-3">
+        <span class="fb-icon">🎨</span> Design Systems
+      </div>
+    </div>
+
+    <!-- Wave separator -->
+    <div class="wave-container">
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 L1440,120 L0,120 Z" fill="#030e1f"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────────── -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap" id="about-img">
+          <div class="about-glow"></div>
+          <div class="about-avatar">
+            <div class="avatar-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+            </div>
+            <div class="avatar-inner">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="60" r="60" fill="url(#avatarGrad)"/>
+                <ellipse cx="60" cy="52" rx="22" ry="24" fill="rgba(255,255,255,0.15)"/>
+                <ellipse cx="60" cy="100" rx="34" ry="28" fill="rgba(255,255,255,0.1)"/>
+                <defs>
+                  <linearGradient id="avatarGrad" x1="0" y1="0" x2="120" y2="120">
+                    <stop offset="0%" stop-color="#4facfe"/>
+                    <stop offset="100%" stop-color="#00f2fe"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="avatar-initials">AJ</span>
+            </div>
+          </div>
+          <div class="about-exp-badge">
+            <span class="exp-num">5+</span>
+            <span class="exp-label">Years of<br/>Excellence</span>
+          </div>
+        </div>
+
+        <div class="about-text" id="about-text">
+          <div class="section-label">About Me</div>
+          <h2 class="section-title">Passionate About <span class="gradient-text">Beautiful Design</span></h2>
+          <p class="about-desc">I'm Alex Jordan, a UI/UX Designer and Creative Developer based in San Francisco. I specialize in crafting immersive digital experiences that blend cutting-edge aesthetics with rock-solid usability principles.</p>
+          <p class="about-desc">My design philosophy is rooted in the ocean — depth, fluidity, and clarity. Every pixel I craft tells a story, every interaction feels as natural as a wave.</p>
+          <div class="about-list">
+            <div class="about-item">
+              <span class="about-item-icon">◉</span>
+              <span>Figma, Framer & Design Systems</span>
+            </div>
+            <div class="about-item">
+              <span class="about-item-icon">◉</span>
+              <span>React, Next.js & Modern CSS</span>
+            </div>
+            <div class="about-item">
+              <span class="about-item-icon">◉</span>
+              <span>Micro-interactions & Motion Design</span>
+            </div>
+            <div class="about-item">
+              <span class="about-item-icon">◉</span>
+              <span>Brand Identity & Visual Systems</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary" id="about-cta">Work With Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SERVICES ───────────────────────────────────────────── -->
+  <section class="services section-pad" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">What I Do</div>
+        <h2 class="section-title">Services I <span class="gradient-text">Offer</span></h2>
+        <p class="section-sub">End-to-end design and development solutions to elevate your digital presence.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="glass-card service-card" id="svc-1">
+          <div class="svc-icon-wrap">
+            <svg class="svc-icon" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="14" fill="url(#sg1)"/>
+              <path d="M14 24 L22 16 L30 24 L22 32 Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="34" cy="18" r="4" stroke="white" stroke-width="2"/>
+              <defs><linearGradient id="sg1" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#4facfe"/><stop offset="1" stop-color="#00f2fe"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="svc-title">UI/UX Design</h3>
+          <p class="svc-desc">Research-driven, pixel-perfect interfaces that delight users and drive conversion through thoughtful design systems.</p>
+          <div class="svc-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">Research</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="glass-card service-card" id="svc-2">
+          <div class="svc-icon-wrap">
+            <svg class="svc-icon" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="14" fill="url(#sg2)"/>
+              <polyline points="16,30 22,18 28,26 32,20" stroke="white" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+              <defs><linearGradient id="sg2" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#667eea"/><stop offset="1" stop-color="#4facfe"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="svc-title">Creative Development</h3>
+          <p class="svc-desc">Turning Figma designs into living, breathing web experiences with smooth animations and flawless responsiveness.</p>
+          <div class="svc-tags">
+            <span class="tag">React</span>
+            <span class="tag">GSAP</span>
+            <span class="tag">Next.js</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="glass-card service-card" id="svc-3">
+          <div class="svc-icon-wrap">
+            <svg class="svc-icon" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="14" fill="url(#sg3)"/>
+              <rect x="12" y="20" width="10" height="16" rx="2" stroke="white" stroke-width="2"/>
+              <rect x="26" y="14" width="10" height="22" rx="2" stroke="white" stroke-width="2"/>
+              <defs><linearGradient id="sg3" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#00f2fe"/><stop offset="1" stop-color="#0a2a4a"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="svc-title">Design Systems</h3>
+          <p class="svc-desc">Scalable, token-based design systems that keep teams aligned and products consistent at any size.</p>
+          <div class="svc-tags">
+            <span class="tag">Tokens</span>
+            <span class="tag">Storybook</span>
+            <span class="tag">A11y</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="glass-card service-card" id="svc-4">
+          <div class="svc-icon-wrap">
+            <svg class="svc-icon" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="14" fill="url(#sg4)"/>
+              <circle cx="24" cy="24" r="8" stroke="white" stroke-width="2"/>
+              <line x1="24" y1="12" x2="24" y2="16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <line x1="24" y1="32" x2="24" y2="36" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <line x1="12" y1="24" x2="16" y2="24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <line x1="32" y1="24" x2="36" y2="24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="sg4" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#4facfe"/><stop offset="1" stop-color="#a18cd1"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="svc-title">Brand Identity</h3>
+          <p class="svc-desc">Distinctive visual identities that communicate your brand's story and stand out in a crowded digital landscape.</p>
+          <div class="svc-tags">
+            <span class="tag">Logo</span>
+            <span class="tag">Guidelines</span>
+            <span class="tag">Assets</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="glass-card service-card" id="svc-5">
+          <div class="svc-icon-wrap">
+            <svg class="svc-icon" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="14" fill="url(#sg5)"/>
+              <rect x="10" y="14" width="28" height="20" rx="3" stroke="white" stroke-width="2"/>
+              <line x1="10" y1="20" x2="38" y2="20" stroke="white" stroke-width="2"/>
+              <circle cx="14.5" cy="17" r="1.5" fill="white"/>
+              <circle cx="19.5" cy="17" r="1.5" fill="white"/>
+              <defs><linearGradient id="sg5" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#00f2fe"/><stop offset="1" stop-color="#667eea"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="svc-title">Web Design</h3>
+          <p class="svc-desc">Visually stunning, conversion-optimized websites that make lasting impressions and achieve measurable results.</p>
+          <div class="svc-tags">
+            <span class="tag">Landing Pages</span>
+            <span class="tag">SaaS</span>
+            <span class="tag">Portfolio</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="glass-card service-card" id="svc-6">
+          <div class="svc-icon-wrap">
+            <svg class="svc-icon" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="14" fill="url(#sg6)"/>
+              <path d="M20 14 L14 24 L20 34" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M28 14 L34 24 L28 34" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="sg6" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#a18cd1"/><stop offset="1" stop-color="#00f2fe"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="svc-title">Motion & Animation</h3>
+          <p class="svc-desc">Purposeful animations and micro-interactions that breathe life into your product and guide users intuitively.</p>
+          <div class="svc-tags">
+            <span class="tag">Lottie</span>
+            <span class="tag">GSAP</span>
+            <span class="tag">CSS Anim</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WORK ──────────────────────────────────────────────── -->
+  <section class="work section-pad" id="work">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Portfolio</div>
+        <h2 class="section-title">Selected <span class="gradient-text">Work</span></h2>
+        <p class="section-sub">A curated collection of projects that showcase my range and depth.</p>
+      </div>
+
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="ux" id="filter-ux">UX Design</button>
+        <button class="filter-btn" data-filter="dev" id="filter-dev">Development</button>
+        <button class="filter-btn" data-filter="brand" id="filter-brand">Branding</button>
+      </div>
+
+      <div class="work-grid" id="work-grid">
+        <div class="work-card" data-category="ux" id="proj-1">
+          <div class="work-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)">
+            <div class="work-img-content">
+              <div class="wi-screen">
+                <div class="wi-bar"></div>
+                <div class="wi-content">
+                  <div class="wi-block wi-block-wide"></div>
+                  <div class="wi-block wi-block-med"></div>
+                  <div class="wi-row">
+                    <div class="wi-card-sm"></div>
+                    <div class="wi-card-sm"></div>
+                    <div class="wi-card-sm"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">UX Design</span>
+            <h3 class="work-title">OceanBank — FinTech App Redesign</h3>
+            <p class="work-desc">Complete UX overhaul of a banking super-app, reducing onboarding friction by 62%.</p>
+            <div class="work-footer">
+              <div class="work-tools">
+                <span class="tool-pill">Figma</span>
+                <span class="tool-pill">Prototyping</span>
+              </div>
+              <a href="#" class="work-link" id="proj-1-link">View →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card work-card-wide" data-category="dev" id="proj-2">
+          <div class="work-img" style="background: linear-gradient(135deg, #667eea 0%, #4facfe 100%)">
+            <div class="work-img-content">
+              <div class="wi-code">
+                <div class="wi-code-line" style="width:70%"></div>
+                <div class="wi-code-line wi-indent" style="width:50%"></div>
+                <div class="wi-code-line wi-indent" style="width:80%"></div>
+                <div class="wi-code-line" style="width:40%"></div>
+                <div class="wi-code-line wi-indent" style="width:60%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">Development</span>
+            <h3 class="work-title">Tide — SaaS Dashboard & Design System</h3>
+            <p class="work-desc">A full-stack SaaS platform with a custom design system serving 10k+ users with real-time analytics.</p>
+            <div class="work-footer">
+              <div class="work-tools">
+                <span class="tool-pill">React</span>
+                <span class="tool-pill">Next.js</span>
+                <span class="tool-pill">Figma</span>
+              </div>
+              <a href="#" class="work-link" id="proj-2-link">View →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="brand" id="proj-3">
+          <div class="work-img" style="background: linear-gradient(135deg, #00f2fe 0%, #a18cd1 100%)">
+            <div class="work-img-content">
+              <div class="wi-brand">
+                <div class="wi-logo-shape"></div>
+                <div class="wi-brand-name"></div>
+                <div class="wi-color-dots">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">Branding</span>
+            <h3 class="work-title">DeepBlue — Brand Identity System</h3>
+            <p class="work-desc">Complete brand identity for a marine tech startup, from logo to full design guidelines.</p>
+            <div class="work-footer">
+              <div class="work-tools">
+                <span class="tool-pill">Illustrator</span>
+                <span class="tool-pill">Brand Guide</span>
+              </div>
+              <a href="#" class="work-link" id="proj-3-link">View →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="ux" id="proj-4">
+          <div class="work-img" style="background: linear-gradient(135deg, #4facfe 0%, #a18cd1 100%)">
+            <div class="work-img-content">
+              <div class="wi-mobile">
+                <div class="wi-mob-notch"></div>
+                <div class="wi-mob-content">
+                  <div class="wi-mob-card"></div>
+                  <div class="wi-mob-row"></div>
+                  <div class="wi-mob-row wi-mob-row-sm"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">UX Design</span>
+            <h3 class="work-title">WaveTrack — Surf Forecast App</h3>
+            <p class="work-desc">iOS/Android surf forecasting app with an immersive, ocean-data-first design language.</p>
+            <div class="work-footer">
+              <div class="work-tools">
+                <span class="tool-pill">Figma</span>
+                <span class="tool-pill">Mobile UX</span>
+              </div>
+              <a href="#" class="work-link" id="proj-4-link">View →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ────────────────────────────────────────────── -->
+  <section class="skills-section section-pad" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Expertise</div>
+        <h2 class="section-title">Skills & <span class="gradient-text">Tools</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="glass-card skills-card" id="skills-design">
+          <h3 class="skills-cat-title">Design</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header"><span>Figma</span><span class="skill-pct">96%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:96%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Framer</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:88%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Illustrator</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:82%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Photoshop</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:78%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card skills-card" id="skills-dev">
+          <h3 class="skills-cat-title">Development</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-header"><span>React / Next.js</span><span class="skill-pct">91%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:91%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>CSS / Animations</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:95%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>TypeScript</span><span class="skill-pct">84%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:84%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>GSAP / Motion</span><span class="skill-pct">79%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--pct:79%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card skills-card skills-card-tools" id="skills-tools">
+          <h3 class="skills-cat-title">Tools & Workflow</h3>
+          <div class="tool-chips">
+            <span class="tool-chip">Notion</span>
+            <span class="tool-chip">Linear</span>
+            <span class="tool-chip">GitHub</span>
+            <span class="tool-chip">Vercel</span>
+            <span class="tool-chip">Storybook</span>
+            <span class="tool-chip">Zeplin</span>
+            <span class="tool-chip">Lottie</span>
+            <span class="tool-chip">Spline</span>
+            <span class="tool-chip">Webflow</span>
+            <span class="tool-chip">Jira</span>
+            <span class="tool-chip">Slack</span>
+            <span class="tool-chip">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─────────────────────────────────────── -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Kind Words</div>
+        <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="glass-card testi-card" id="testi-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Alex transformed our entire product vision into an experience our users genuinely love. The attention to depth and the ocean-like fluidity of the UI is unmatched."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">MS</div>
+            <div>
+              <div class="testi-name">Marcus S.</div>
+              <div class="testi-role">CEO, TideWave SaaS</div>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testi-card" id="testi-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Working with Alex was a dream. The design system they built has saved our team hundreds of hours. Truly world-class quality and communication."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #667eea, #4facfe)">RP</div>
+            <div>
+              <div class="testi-name">Rachel P.</div>
+              <div class="testi-role">Product Lead, DeepBlue</div>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testi-card" id="testi-3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The rebrand Alex delivered exceeded every expectation. Our conversion rate jumped 40% in the first month post-launch. Absolutely exceptional work."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #00f2fe, #a18cd1)">JK</div>
+            <div>
+              <div class="testi-name">Jin K.</div>
+              <div class="testi-role">Founder, OceanBank</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────────────── -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <!-- Wave top -->
+      <div class="contact-wave-top">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,20 1440,40 L1440,0 L0,0 Z" fill="#030e1f"/>
+        </svg>
+      </div>
+
+      <div class="contact-inner">
+        <div class="contact-text" id="contact-text">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing</span></h2>
+          <p class="contact-desc">Ready to transform your digital presence? I'd love to hear about your project. Drop me a message and let's create something extraordinary together.</p>
+          <div class="contact-info-list">
+            <a href="mailto:alex@oceanui.design" class="contact-info-item" id="email-link">
+              <div class="ci-icon">✉</div>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value">alex@oceanui.design</div>
+              </div>
+            </a>
+            <a href="#" class="contact-info-item" id="location-link">
+              <div class="ci-icon">◎</div>
+              <div>
+                <div class="ci-label">Location</div>
+                <div class="ci-value">San Francisco, CA</div>
+              </div>
+            </a>
+            <a href="#" class="contact-info-item" id="availability-link">
+              <div class="ci-icon">◈</div>
+              <div>
+                <div class="ci-label">Availability</div>
+                <div class="ci-value">Open to freelance & full-time</div>
+              </div>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-dribbble" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 4.5 C8 4.5 10 10 13 11" stroke="currentColor" stroke-width="2" fill="none"/><path d="M4.5 15 C6 13 10 11.5 14 12" stroke="currentColor" stroke-width="2" fill="none"/><path d="M13 11 C14 14 15 19 14.5 21" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#" class="social-btn" id="social-behance" aria-label="Behance">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><text x="2" y="17" font-size="14" font-weight="bold" fill="currentColor">Bē</text></svg>
+            </a>
+            <a href="#" class="social-btn" id="social-linkedin" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-btn" id="social-twitter" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="form-name">Name</label>
+              <input type="text" id="form-name" name="name" placeholder="Your full name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email</label>
+              <input type="email" id="form-email" name="email" placeholder="your@email.com" autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" name="subject" placeholder="Project inquiry…" />
+          </div>
+          <div class="form-group">
+            <label for="form-budget">Budget Range</label>
+            <select id="form-budget" name="budget">
+              <option value="" disabled selected>Select budget…</option>
+              <option value="1k-3k">$1k – $3k</option>
+              <option value="3k-8k">$3k – $8k</option>
+              <option value="8k-20k">$8k – $20k</option>
+              <option value="20k+">$20k+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <div class="form-success" id="form-success" aria-live="polite">
+            <span>✓</span> Message sent! I'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a class="nav-logo" href="#">
+          <span class="logo-icon">◈</span>
+          <span>OceanUI</span>
+        </a>
+        <p class="footer-copy">© 2026 Alex Jordan · Crafted with ❤ & ocean vibes</p>
+        <a href="#hero" class="back-top" id="back-top" aria-label="Back to top">↑</a>
+      </div>
+    </div>
+    <!-- Animated bottom wave -->
+    <div class="footer-wave">
+      <div class="fw-bar fw-1"></div>
+      <div class="fw-bar fw-2"></div>
+      <div class="fw-bar fw-3"></div>
+      <div class="fw-bar fw-4"></div>
+      <div class="fw-bar fw-5"></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
